@@ -1,0 +1,12 @@
+.file-wrapper {
+  margin: auto;
+  width: 600px;
+  padding: 20px;
+  border-radius: 5px;
+  border: 2px dashed #90caf9;
+  text-align: center;
+  background-color: #e9f6ff;
+}
+.fa-cloud-upload-alt {
+  color: #3f51b5;
+}
