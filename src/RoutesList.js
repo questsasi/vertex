@@ -9,6 +9,7 @@ import SignUp from "./components/common/SignUp";
 import Dashboard from "./components/Dashboard";
 import IncomeTaxCalculation from "./components/IncomeTaxCalculation";
 import IncomeReview from "./components/IncomeReview";
+import IncomeDeduction from "./components/IncomeDeduction";
 
 function RoutesList() {
 
@@ -22,6 +23,7 @@ function RoutesList() {
       <Route path="login" element={<Login />} />
       <Route path="signup" element={<SignUp />} />
       <Route path="income-tax-calculation" element={<IncomeTaxCalculation />} />
+      <Route path="income-deduction" element={<IncomeDeduction />} />
       <Route path="income-review" element={<IncomeReview />} />
       <Route path="dashboard" element={<Dashboard />} />
       <Route path="" element={<Dashboard />} />
